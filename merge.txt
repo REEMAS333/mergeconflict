@@ -1,1 +1,1 @@
-merge file
+merge type
